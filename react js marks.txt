@@ -1,0 +1,15 @@
+	viva   -  practical
+
+Atul -  x / / x  - 12 - 17
+Anvi -  / y y y  - 18 - 35
+Rupesh - y y / y - 30 - 47.5
+Neha - x x x y -   15 - 20
+Mayank - y x y y - 30 - 45
+Vivek - y x x / -  30 - 37.5      
+
+
+Username
+mqasimkhan122_db_user
+
+Password
+TyNv39tB7O2UWocg       
